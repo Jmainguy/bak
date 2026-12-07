@@ -8,7 +8,7 @@ this_directory = Path(__file__).parent
 long_description = (this_directory / "README.md").read_text()
 
 setup(name='bak',
-      version='0.4.3',
+      version='0.4.4',
       license='GPLv2',
       description='Backup a file or directory, defaults to same path with suffix .bak',
       author='Jonathan Mainguy',
